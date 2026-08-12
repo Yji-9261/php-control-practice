@@ -17,11 +17,11 @@ function evaluate($score)
      */
     if ($score >= 90) {
         return "評価A";
-    } else if ($score >= 80) {
+    } elseif ($score >= 80) {
         return "評価B";
-    } else if ($score >= 70) {
+    } elseif ($score >= 70) {
         return "評価C";
-    } else if ($score >= 60) {
+    } elseif ($score >= 60) {
         return "評価D";
     } else {
         return "評価F";
